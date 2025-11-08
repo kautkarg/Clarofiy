@@ -1,0 +1,70 @@
+{
+  "placeholderImages": [
+    {
+      "id": "clarofiy-hero",
+      "description": "A group of young people enjoying a bright, modern living space, representing community and co-living.",
+      "imageUrl": "https://images.unsplash.com/photo-1573164713988-8665fc963095?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHx5b3VuZyUyMHBlb3BsZSUyMGNvLWxpdmluZ3xlbnwwfHx8fDE3NjE3NDU1NTV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "community living"
+    },
+    {
+      "id": "listing-1-1",
+      "description": "A clean and tidy hostel bedroom with bunk beds.",
+      "imageUrl": "https://images.unsplash.com/photo-1555854877-bab0e564b8d5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxob3N0ZWwlMjByb29tfGVufDB8fHx8MTc2MTM5MDk2M3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "hostel room"
+    },
+    {
+      "id": "listing-1-2",
+      "description": "The common area of a hostel with seating.",
+      "imageUrl": "https://images.unsplash.com/photo-1727926498576-d2dd095aa117?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxob3N0ZWwlMjBjb21tb24lMjBhcmVhfGVufDB8fHx8MTc2MTUwNTY3OXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "hostel common area"
+    },
+    {
+      "id": "listing-2-1",
+      "description": "A private room in a PG with a single bed and a desk.",
+      "imageUrl": "https://images.unsplash.com/photo-1628870571248-4f5db428986c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxwcml2YXRlJTIwcm9vbXxlbnwwfHx8fDE3NjE1MDU2Nzl8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "private room"
+    },
+    {
+      "id": "listing-2-2",
+      "description": "A modern kitchen area in a PG.",
+      "imageUrl": "https://images.unsplash.com/photo-1632583824020-937ae9564495?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxtb2Rlcm4lMjBraXRjaGVufGVufDB8fHx8MTc2MTQzNzczM3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "modern kitchen"
+    },
+    {
+      "id": "listing-3-1",
+      "description": "A spacious shared room with multiple beds.",
+      "imageUrl": "https://images.unsplash.com/photo-1759310706853-c269edbfd3da?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxzaGFyZWQlMjByb29tfGVufDB8fHx8MTc2MTUwNTY3OXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "shared room"
+    },
+    {
+      "id": "listing-4-1",
+      "description": "Exterior view of a modern hostel building.",
+      "imageUrl": "https://images.unsplash.com/photo-1479293581560-aee98bb24f7f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxtb2Rlcm4lMjBidWlsZGluZ3xlbnwwfHx8fDE3NjE1MDM2Mzd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "modern building"
+    },
+    {
+      "id": "listing-5-1",
+      "description": "A cozy girls' PG room with pink and white decor.",
+      "imageUrl": "https://images.unsplash.com/photo-1556172651-b4e8ed748dfe?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxnaXJscyUyMHJvb218ZW58MHx8fHwxNzYxNTA1Njc4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "girls room"
+    },
+    {
+      "id": "listing-6-1",
+      "description": "A boys' PG room with study tables.",
+      "imageUrl": "https://images.unsplash.com/photo-1619713735511-3184e30c7115?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxib3lzJTIwcm9vbXxlbnwwfHx8fDE3NjE1MDU2Nzl8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "boys room"
+    },
+    {
+      "id": "listing-7-1",
+      "description": "A well-lit bathroom in a hostel.",
+      "imageUrl": "https://images.unsplash.com/photo-1610420920332-31c84eb84690?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxob3N0ZWwlMjBiYXRocm9vbXxlbnwwfHx8fDE3NjE1MDU2Nzh8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "hostel bathroom"
+    },
+    {
+      "id": "listing-8-1",
+      "description": "A rooftop terrace of a PG with seating.",
+      "imageUrl": "https://images.unsplash.com/photo-1664190052514-6b4271caf147?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxyb29mdG9wJTIwdGVycmFjZXxlbnwwfHx8fDE3NjE0NzI4MTN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "rooftop terrace"
+    }
+  ]
+}
